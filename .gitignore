@@ -201,7 +201,29 @@ cython_debug/
 .cursorignore
 .cursorindexingignore
 
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/coverage/
+frontend/tsconfig.tsbuildinfo
+
+# Local application data
+assets/incubatory.sqlite3
+
 # Marimo
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/.vite/
+
+# Runtime data
+data/
+.run/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
